@@ -1,0 +1,55 @@
+body{
+    background-image: url("count.png");
+    background-size: cover;
+    min-height: 100vh;
+}
+
+h1{
+       text-align: center;
+}
+
+#btn{
+    background-color: darkred;
+    color: white;
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+    padding:10px 0;
+    margin-bottom:5px;
+    border-radius:5px;
+    font-weight:bold;
+    width:200px;
+    border:none;
+    cursor: pointer;
+}
+
+ #btn:focus {
+  outline: 3px solid rgba(100, 149, 237, 0.6);
+  outline-offset: 1px;
+}
+
+#save-btn{
+    background-color: darkgreen;
+    color: white;
+    display:flex;
+    justify-content: center;
+    margin-top:15px;
+    margin-left: auto;
+    margin-right: auto;
+    padding:10px 0;
+    margin-bottom:5px;
+    border-radius:5px;
+    font-weight:bold;
+    width:200px;
+    border:none;
+    cursor: pointer;
+}
+
+#save-btn:focus {
+  outline: 3px solid rgba(100, 149, 237, 0.6);
+  outline-offset: 1px;
+}
+
+h2{
+    text-align:center;
+}
